@@ -1,0 +1,61 @@
+name: truly_suite_notes
+description: "Truly Suite Notes: plain-text notes written full screen, saved to your Truly account if you log in."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Everything Notes is (the user asked, 2026-12-02): the notes, the
+  # full-screen editor, and saving to the account once the user logs in.
+  truly_notes:
+    path: ../packages/truly_notes
+  # The optional log-in, and this app's own device on the server.
+  truly_account:
+    path: ../packages/truly_account
+  # The profile icon in the top bar once signed in (the user asked,
+  # 2026-12-06).
+  truly_profile:
+    path: ../packages/truly_profile
+  truly_ui:
+    path: ../packages/truly_ui
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  # tool/store_screens_test.dart's helpers (Google Play's screenshots).
+  truly_store_screens:
+    path: ../packages/truly_store_screens
+  # The launcher icons (branding/truly-suite-icons/make_icons.js draws them).
+  flutter_launcher_icons: ^0.14.4
+
+# The Truly Suite icon: drawn by branding/truly-suite-icons/make_icons.js
+# into assets/icon; then run `dart run flutter_launcher_icons`.
+flutter_launcher_icons:
+  image_path: "assets/icon/app_icon.png"
+  android: true
+  # The iPhone's (2026-12-14); Apple refuses an icon with transparency.
+  ios: true
+  remove_alpha_ios: true
+  adaptive_icon_background: "assets/icon/app_icon_background.png"
+  adaptive_icon_foreground: "assets/icon/app_icon_foreground.png"
+  adaptive_icon_foreground_inset: 0
+  min_sdk_android: 24
+  web:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    background_color: "#FFFFFF"
+    theme_color: "#F53CEC"
+  windows:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    icon_size: 256
+
+flutter:
+  uses-material-design: true
