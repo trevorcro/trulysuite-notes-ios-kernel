@@ -24,6 +24,9 @@ dependencies:
     path: ../packages/truly_profile
   truly_ui:
     path: ../packages/truly_ui
+  # Continue with Facebook on the web (the user asked, 2026-12-18).
+  truly_facebook_login:
+    path: ../packages/truly_facebook_login
 
 dev_dependencies:
   flutter_test:

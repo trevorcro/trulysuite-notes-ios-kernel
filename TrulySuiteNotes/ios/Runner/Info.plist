@@ -2,6 +2,20 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<!-- Facebook's SDK is linked for Continue with Facebook on the web only
+	     (2026-12-18): given the app id so it never stops the app at launch;
+	     no app events, no advertising id. The Meta app "Truly Suite: Truly
+	     One"; the client token ships in apps by design. -->
+	<key>FacebookAppID</key>
+	<string>2028385761173894</string>
+	<key>FacebookClientToken</key>
+	<string>9adcd879db7092113e74ab3d42dae136</string>
+	<key>FacebookDisplayName</key>
+	<string>Truly Suite: Truly One</string>
+	<key>FacebookAutoLogAppEventsEnabled</key>
+	<false/>
+	<key>FacebookAdvertiserIDCollectionEnabled</key>
+	<false/>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>CFBundleDevelopmentRegion</key>
