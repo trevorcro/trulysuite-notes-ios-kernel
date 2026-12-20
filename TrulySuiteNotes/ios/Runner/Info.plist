@@ -21,7 +21,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Truly Suite Notes</string>
+	<string>Document Studio with E-Sign</string>
 	<key>NSCameraUsageDescription</key>
 	<string>Scanning a document into a note uses the camera.</string>
 	<key>NSPhotoLibraryUsageDescription</key>

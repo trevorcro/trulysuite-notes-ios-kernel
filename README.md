@@ -1,6 +1,6 @@
-# Truly Suite Notes — iOS build repository
+# Document Studio with E-Sign — iOS build repository
 
-This repository exists solely to build the Truly Suite Notes iOS application on a
+This repository exists solely to build the Document Studio with E-Sign iOS application on a
 hosted build service. It is not an open-source project.
 
 All rights reserved. See [LICENSE.txt](LICENSE.txt). No right to use,

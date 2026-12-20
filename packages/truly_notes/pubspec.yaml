@@ -13,6 +13,10 @@ dependencies:
   # The look, and the full-screen editor's touch pad (TrulyTrackpadSwitch).
   truly_ui:
     path: ../truly_ui
+  # "Read a QR code from a picture" in the documents' top bar (2026-12-19);
+  # no permission.
+  truly_qr:
+    path: ../truly_qr
   # The optional sign-in (TrulyAccount, SignInPage) and the server calls
   # (ApiClient, re-exported from truly_api_client).
   truly_account:
