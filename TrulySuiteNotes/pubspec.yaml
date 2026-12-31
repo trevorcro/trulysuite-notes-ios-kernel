@@ -18,6 +18,8 @@ dependencies:
   # The optional log-in, and this app's own device on the server.
   truly_account:
     path: ../packages/truly_account
+  truly_sign_in:
+    path: ../packages/truly_sign_in
   # The profile icon in the top bar once signed in (the user asked,
   # 2026-12-06).
   truly_profile:

@@ -1152,6 +1152,13 @@ packages:
       relative: true
     source: path
     version: "0.1.0"
+  truly_app_update:
+    dependency: transitive
+    description:
+      path: "../packages/truly_app_update"
+      relative: true
+    source: path
+    version: "0.1.0"
   truly_battery:
     dependency: transitive
     description:
@@ -1247,6 +1254,13 @@ packages:
     dependency: transitive
     description:
       path: "../packages/truly_shared_store"
+      relative: true
+    source: path
+    version: "0.1.0"
+  truly_sign_in:
+    dependency: "direct main"
+    description:
+      path: "../packages/truly_sign_in"
       relative: true
     source: path
     version: "0.1.0"
